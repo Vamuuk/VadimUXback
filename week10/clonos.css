@@ -1,0 +1,14 @@
+body{
+    background-attachment: fixed;
+    background-image: url(21_ARsu.jpg);
+
+}
+.p{
+    font-family: 'Arial', sans-serif; 
+    font-weight: bold;                
+    text-align: center;               
+    text-transform: uppercase;        
+    text-shadow: 3px 3px 10px rgb(216, 0, 0);  
+    letter-spacing: 2px;
+    font-size: 1200px;
+}
